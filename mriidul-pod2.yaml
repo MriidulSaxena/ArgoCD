@@ -1,0 +1,13 @@
+apiVersion   : v1
+kind         : Pod    
+metadata     : 
+  name       : mriidul-pod2
+  namespace  : default
+  labels    :
+    app      : MyApp     
+spec         :
+  containers : 
+    - name   : mriidul-con2
+      image  : devopsinsiders/netflix-clone:latest
+      ports  :
+        - containerPort : 80
