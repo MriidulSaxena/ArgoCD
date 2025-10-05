@@ -1,0 +1,20 @@
+apiVersion   : v1
+kind         : Pod    
+metadata     : 
+  name       : pod
+  namespace  : default
+  labels    :
+    app      : MyApp     
+spec         :
+  containers : 
+    - name   : mriidul-con
+      image  : nginx:latest
+      ports  : 
+        - containerPort : 80
+   
+
+
+        
+
+
+
